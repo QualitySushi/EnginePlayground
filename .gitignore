@@ -1,0 +1,198 @@
+# ===========================
+#      UNITY CORE IGNORES
+# ===========================
+
+# Ignore Unity generated files
+*.unity
+*.unityproj
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.suo
+*.dll
+*.exe
+
+# ===========================
+#        DIRECTORIES
+# ===========================
+
+# Builds and build metadata
+Build/
+Builds/
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+
+# Cache + package cache
+PackageCache/
+PackageCache/Data/
+Cache/
+CacheServer/
+ShaderCache/
+UnityPackageManager/
+UnityPackageManagerCache/
+
+# Unity Cloud Build
+CloudBuild/
+CloudBuild/Data/
+
+# Unity Collaborate
+.collab/
+
+# Addressables
+Addressables/
+Addressables/Data/
+
+# Localization
+Localization/
+Localization/Data/
+
+# Scriptable Build Pipeline
+SBP/
+SBP/Data/
+
+# UI Builder
+UIBuilder/
+UIBuilder/Data/
+
+# Visual Scripting
+VisualScripting/
+VisualScripting/Data/
+
+# DOTS / ECS
+DOTS/
+DOTS/Data/
+EntitiesCache/
+BurstCache/
+
+# XR
+XR/
+XR/Data/
+
+# Multiplayer / Netcode
+Multiplayer/
+Multiplayer/Data/
+
+# Physics artifacts
+PhysicsCache/
+PhysicsCache/Data/
+
+# Unity Asset Store tools
+Assets/AssetStoreTools*
+
+# Crash data, profiler reports, analytics
+CrashReports/
+CrashReports/Data/
+EditorLogs/
+EditorLogs/Data/
+Analytics/
+Analytics/Data/
+PerformanceReporting/
+PerformanceReporting/Data/
+profiling/
+*.profilerdata
+*.cpuprofile
+*.memsnap
+
+# Test results
+TestResults/
+TestResults/Data/
+*.trx
+coverage/
+
+# ===========================
+#      PROJECT META
+# ===========================
+
+# VS / VS Code / Rider
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.unityproj
+*.vcxproj
+*.vcxproj.filters
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# ===========================
+#      OS / TEMP FILES
+# ===========================
+
+# macOS
+.DS_Store
+
+# Linux
+*.swp
+*~
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs / Temp / Cache / Backups
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# ===========================
+#   DOCUMENTATION / NPM ETC
+# ===========================
+
+# Auto-generated documentation
+Docs/
+Documentation/
+
+# npm
+node_modules/
+
+# ===========================
+#   RENDER PIPELINES / VFX
+# ===========================
+
+# HDRP, URP, Built-in pipeline-generated caches
+RenderPipelines/
+RenderPipelines/Data/
+Resources/Generated/
+
+# Shader Graph cache
+ShaderGraph/
+ShaderGraph/Data/
+
+# VFX Graph
+VFX/
+VFX/Data/
+VFXCache/
+
+# Cinemachine
+Cinemachine/
+Cinemachine/Data/
+
+# ===========================
+#   POST PROCESSING
+# ===========================
+
+# Unity Post Processing files
+PostProcessing/
+PostProcessing/Data/
+PostProcessingProfiles/
+*.postprocessprofile
+*.postprocesssettings
+
+# ===========================
+#   GENERATED GAME DATA
+# ===========================
+
+Generated/
+Generated/Data/
+StreamingAssets/aa/*      # addressables built artifacts
+AssetBundles/**            # custom bundle outputs
